@@ -1,0 +1,3 @@
+# Ignorar archivos sensibles
+target/classes/serviceAccountKey.json
+target/classes/firebase-service-account.json
